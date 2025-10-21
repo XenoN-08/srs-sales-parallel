@@ -1,0 +1,6 @@
+ProductID,ProductName,Quantity,Price,Date
+103,Keyboard,5,5000.00,2025-10-01
+109,Power Bank,6,9000.00,2025-10-02
+102,Mouse,20,2500.00,2025-10-02
+110,Router,1,40000.00,2025-10-03
+105,Webcam,2,8000.00,2025-10-03
